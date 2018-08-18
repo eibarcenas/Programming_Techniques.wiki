@@ -48,7 +48,7 @@ necesarios.
 ### Prueba de escritorio
 ![Prueba de escritorio](https://github.com/erickbarcenas/C_Gato/blob/master/Practica_2/P2_Encapsulamiento_Herencia/info/img/Pruebas.PNG)
 ## Conclusión
-La **herencia1** funciona como en la biología, es decir, el hijo recibe los atributos y métodos de su 'padre' y el hijo puede crear los suyos.
+La **herencia** funciona como en la biología, es decir, el hijo recibe los atributos y métodos de su 'padre' y el hijo puede crear los suyos.
 
 El **encapsulamiento** es la ocultación de información, datos o funciones especiales a los usuarios,
 de tal manera  que el usuario solo conozca el funcionamiento externo,
