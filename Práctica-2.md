@@ -45,7 +45,7 @@ Una vez comprobado lo anterior, deberá añadirse al menos un atributo nuevo a
 la clase derivada, así como los métodos de lectura/escritura de valores que sean
 necesarios.
 
-### Resultado final
+### Prueba de escritorio
 ![Prueba de escritorio](https://github.com/erickbarcenas/C_Gato/blob/master/Practica_2/P2_Encapsulamiento_Herencia/info/img/Pruebas.PNG)
 ## Conclusión
 La **herencia1** funciona como en la biología, es decir, el hijo recibe los atributos y métodos de su 'padre' y el hijo puede crear los suyos.
