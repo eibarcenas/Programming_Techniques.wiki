@@ -5,9 +5,9 @@
 base, obviando la implementación de los métodos y propiedades, y ocultando al
 usuario la estructura interna de programación.
 ### II. Objetivos específicos:
- Implementar una clase base.
- Establecer restricciones de acceso al código.
- Apreciar las ventajas que ofrece el uso de la herencia y el encapsulamiento.
+* Implementar una clase base.
+* Establecer restricciones de acceso al código.
+* Apreciar las ventajas que ofrece el uso de la herencia y el encapsulamiento.
 
 ## Introducción
 El paradigma de la programación orientada a objetos surge debido a la necesidad de realizar
@@ -28,7 +28,8 @@ un televisor sin saber a ciencia cierta cómo se genera la imagen en la pantalla
 requiere internamente para poder cambiar de canal, modificar el volumen, el brillo, etc.
 
 ## Desarrollo
-### [I. Actividad 1 - Creación de una clase base](https://www.youtube.com/watch?v=c-wsjSkgoa8)
+### [I. Actividad 1 - Creación de una clase base](/Practica_2/P2_Encapsulamiento_Herencia/Clase_Humano.cs)
+
 El alumno definirá y programará una clase que cuente con al menos tres
 atributos y los métodos necesarios para la lectura y/o escritura de los valores de
 cada atributo.
