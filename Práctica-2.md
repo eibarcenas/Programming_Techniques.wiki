@@ -28,7 +28,7 @@ un televisor sin saber a ciencia cierta cómo se genera la imagen en la pantalla
 requiere internamente para poder cambiar de canal, modificar el volumen, el brillo, etc.
 
 ## Desarrollo
-### [I. Actividad 1 - Creación de una clase base](/Practica_2/P2_Encapsulamiento_Herencia/Clase_Humano.cs)
+### [I. Actividad 1 - Creación de una clase base](https://github.com/erickbarcenas/C_Gato/blob/master/Practica_2/P2_Encapsulamiento_Herencia/Clase_Humano.cs)
 
 El alumno definirá y programará una clase que cuente con al menos tres
 atributos y los métodos necesarios para la lectura y/o escritura de los valores de
