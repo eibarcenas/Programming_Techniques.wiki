@@ -1,6 +1,7 @@
 # Programación Orientada a Objetos (POO)
 
 ![Pilares de la POO](https://github.com/erickbarcenas/C_Gato/blob/master/Anexos/Conceptos/img/Pilares.png)
+
 La programación orientada a objetos consiste en cuatro conceptos muy importantes los cuales se explican brevemente a continuación:
 
 ## Abstracción
