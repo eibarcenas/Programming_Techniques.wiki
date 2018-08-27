@@ -20,14 +20,31 @@ Programe una clase que incluya al menos un método que sea susceptible de tener 
 
 
 ```csharp
-// Hello1.cs
-public class Hello1
-{
-    public static void Main()
-    {
-        System.Console.WriteLine("Hello, World!");
-    }
-}
+// Clase_Sensor.cs
+internal abstract string Alarma();
+            internal virtual string Acelerar()
+        {
+            if (Distancia_Ingresada >= 50)
+            {
+                Activar_Aceleracion = "Acelerando"; //opción para moverse
+            }
+            else if (Distancia_Ingresada <= 2)
+            {
+                Activar_Aceleracion = "En proceso de desacelerar y detenerse"; //ya no se tiene que mover
+                Sonando_Alarma = Alarma();
+                Llantas_Stop = Frenar();
+            }
+            else
+            {
+                Activar_Aceleracion = " ";
+            }
+
+            return Activar_Aceleracion + " " + Sonando_Alarma + Llantas_Stop;
+        }
+
+...
+Hola
+...
 ```
 
 
