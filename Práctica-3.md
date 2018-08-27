@@ -42,9 +42,21 @@ Programe una clase que incluya al menos un método que sea susceptible de tener 
         }
 ```
 
-***En las clases inferiores hice los cambios con override***
-[![Little red ridning hood](http://i.imgur.com/7YTMFQp.png)](https://vimeo.com/3514904 "Little red riding hood - Click to Watch!")
+***__En las clases inferiores hice los cambios con override__***
+```csharp
+// Ejemplo: Clase_Sensor_Delantero.cs 
 
+        internal override string Alarma()
+        {
+            return "Alarma delantera sonando";
+        }
+
+  
+        internal override string Frenar()
+        {
+            return "Llantas delanteras frenando";
+        }
+```
 ### [II. Actividad 2 - Implementación del polimorfismo](www.google.com)
 
 A partir de la clase base previamente definida, mediante la herencia, genere al menos una clase derivada que redefina apropiadamente el comportamiento todos sus métodos virtuales. Elabore las pruebas de escritorio necesarias para verificar el funcionamiento correcto de toda la funcionalidad de la clase derivada.
