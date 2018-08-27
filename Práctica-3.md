@@ -21,8 +21,7 @@ Programe una clase que incluya al menos un método que sea susceptible de tener 
 
 ```csharp
 // Clase_Sensor.cs
-internal abstract string Alarma();
-            internal virtual string Acelerar()
+        internal virtual string Acelerar()
         {
             if (Distancia_Ingresada >= 50)
             {
@@ -41,11 +40,12 @@ internal abstract string Alarma();
 
             return Activar_Aceleracion + " " + Sonando_Alarma + Llantas_Stop;
         }
-
-...
-Hola
-...
 ```
+
+***En las clases inferiores hice los cambios con override***
+<a href="http://www.youtube.com/watch?feature=player_embedded&v=YOUTUBE_VIDEO_ID_HERE
+" target="_blank"><img src="http://img.youtube.com/vi/YOUTUBE_VIDEO_ID_HERE/0.jpg" 
+alt="IMAGE ALT TEXT HERE" width="240" height="180" border="10" /></a>
 
 
 ### [II. Actividad 2 - Implementación del polimorfismo](www.google.com)
