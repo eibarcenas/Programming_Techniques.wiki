@@ -53,9 +53,13 @@ Programe una clase que incluya al menos un método que sea susceptible de tener 
         }
 ```
 
+
+### [II. Actividad 2 - Implementación del polimorfismo](www.google.com)
+
+A partir de la clase base previamente definida, mediante la herencia, genere al menos una clase derivada que redefina apropiadamente el comportamiento todos sus métodos virtuales. Elabore las pruebas de escritorio necesarias para verificar el funcionamiento correcto de toda la funcionalidad de la clase derivada.
 ***__En las clases inferiores hice los cambios con override__***
 ```csharp
-// Ejemplo: Clase_Sensor_Delantero.cs 
+// Clase_Sensor_Delantero.cs 
 
         internal override string Alarma()
         {
@@ -74,9 +78,51 @@ Programe una clase que incluya al menos un método que sea susceptible de tener 
             return "The car can move forward" + Environment.NewLine;
         }
 ```
-### [II. Actividad 2 - Implementación del polimorfismo](www.google.com)
 
-A partir de la clase base previamente definida, mediante la herencia, genere al menos una clase derivada que redefina apropiadamente el comportamiento todos sus métodos virtuales. Elabore las pruebas de escritorio necesarias para verificar el funcionamiento correcto de toda la funcionalidad de la clase derivada.
+```csharp
+// Clase_Sensor_Trasero.cs 
+internal override string Alarma()
+        {
+            return "Back alarm activated" + Environment.NewLine;
+        }
+
+        internal override string Frenar()
+        {
+            return "Back wheels braking" + Environment.NewLine; 
+        }
+
+        internal override string GetMovimiento()
+        {
+            return "The car can move back" + Environment.NewLine; 
+        }
+```
+
+```csharp
+// Clase_Sensor_Neutral.cs 
+        internal override string Frenar()
+        {
+            return "Wheels without brakes" + Environment.NewLine; 
+        }
+
+        internal override string GetMovimiento()
+        {
+            return "In a neutral state" + Environment.NewLine; 
+        }
+
+        internal string GetMovimiento(string a)
+        {
+            return "Braking in the dry" + Environment.NewLine;
+        }
+```
+
+## Resultados
+![Imagen 1][1]  ![Imagen 2][2]  ![Imagen 3][3]  ![Imagen 4][4]  ![Imagen 5][5]
+
+ [1]: pictures/avatar.png
+ [2]: pictures/scaphandre.png "scaphandre"
+ [3]: pictures/avatar.png
+ [4]: pictures/scaphandre.png "scaphandre"
+ [5]: pictures/scaphandre.png "scaphandre"
 
 ## Conclusión
 
