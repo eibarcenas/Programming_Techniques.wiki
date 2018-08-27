@@ -38,7 +38,7 @@ Programe una clase que incluya al menos un método que sea susceptible de tener 
             }
 
             return Activar_Aceleracion + " " + Sonando_Alarma + Llantas_Stop;
-        }``````
+        }``
 
 
 ### [II. Actividad 2 - Implementación del polimorfismo](www.google.com)
