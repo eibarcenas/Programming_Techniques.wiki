@@ -21,15 +21,16 @@ Programe una clase que incluya al menos un método que sea susceptible de tener 
 
 ```csharp
 // Clase_Sensor.cs
+              internal abstract string Alarma();
         internal virtual string Acelerar()
         {
             if (Distancia_Ingresada >= 50)
             {
-                Activar_Aceleracion = "Acelerando"; //opción para moverse
+                Activar_Aceleracion = "Speeding up" + Environment.NewLine; //opción para moverse
             }
             else if (Distancia_Ingresada <= 2)
             {
-                Activar_Aceleracion = "En proceso de desacelerar y detenerse"; //ya no se tiene que mover
+                Activar_Aceleracion = "Slowing down" + Environment.NewLine; //ya no se tiene que mover
                 Sonando_Alarma = Alarma();
                 Llantas_Stop = Frenar();
             }
@@ -40,6 +41,16 @@ Programe una clase que incluya al menos un método que sea susceptible de tener 
 
             return Activar_Aceleracion + " " + Sonando_Alarma + Llantas_Stop;
         }
+
+        internal virtual string GetMovimiento()
+        {
+            return "Dirección Movimeinto" + Environment.NewLine;
+        }
+
+        internal virtual string Moviendose()
+        {
+            return "Moviendose" + Environment.NewLine;
+        }
 ```
 
 ***__En las clases inferiores hice los cambios con override__***
@@ -48,13 +59,19 @@ Programe una clase que incluya al menos un método que sea susceptible de tener 
 
         internal override string Alarma()
         {
-            return "Alarma delantera sonando";
+            return "Front alarm activated" + Environment.NewLine; 
+        
         }
 
   
         internal override string Frenar()
         {
-            return "Llantas delanteras frenando";
+            return "Front wheels Braking dry" + Environment.NewLine;
+        }
+
+        internal override string GetMovimiento()
+        {
+            return "The car can move forward" + Environment.NewLine;
         }
 ```
 ### [II. Actividad 2 - Implementación del polimorfismo](www.google.com)
