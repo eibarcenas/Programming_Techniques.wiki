@@ -14,7 +14,7 @@ El polimorfismo suele considerarse el tercer pilar de la programación orientada
 
 ## Desarrollo
 
-### [I. Actividad 1 - Definir una clase base](www.google.com)
+### [I. Actividad 1 - Definir una clase base](https://github.com/erickbarcenas/C_Gato/blob/master/Practica_3/SensorAuto/SensorAuto/Clase_Sensor.cs)
 
 Programe una clase que incluya al menos un método que sea susceptible de tener un comportamiento distinto al ser heredado a una clase derivada. Declare este tipo de métodos como métodos virtuales. Elabore las pruebas de escritorio necesarias para verificar el funcionamiento correcto de toda la funcionalidad de la clase base.
 
@@ -54,7 +54,7 @@ Programe una clase que incluya al menos un método que sea susceptible de tener 
 ```
 
 
-### [II. Actividad 2 - Implementación del polimorfismo](www.google.com)
+### [II. Actividad 2 - Implementación del polimorfismo](https://github.com/erickbarcenas/C_Gato/blob/master/Practica_3/SensorAuto/SensorAuto/Clase_Sensor_Delantero.cs)
 
 A partir de la clase base previamente definida, mediante la herencia, genere al menos una clase derivada que redefina apropiadamente el comportamiento todos sus métodos virtuales. Elabore las pruebas de escritorio necesarias para verificar el funcionamiento correcto de toda la funcionalidad de la clase derivada.
 ***__En las clases inferiores hice los cambios con override__***
@@ -116,13 +116,12 @@ internal override string Alarma()
 ```
 
 ## Resultados
-![Imagen 1][1]  ![Imagen 2][2]  ![Imagen 3][3]  ![Imagen 4][4]  ![Imagen 5][5]
+![Imagen 1][1]  ![Imagen 2][2]  ![Imagen 3][3]  
 
- [1]: pictures/avatar.png
- [2]: pictures/scaphandre.png "scaphandre"
- [3]: pictures/avatar.png
- [4]: pictures/scaphandre.png "scaphandre"
- [5]: pictures/scaphandre.png "scaphandre"
+ [1]: https://github.com/erickbarcenas/C_Gato/blob/master/Anexos/Conceptos/img/P_3/Driver_1.PNG
+ [2]: https://github.com/erickbarcenas/C_Gato/blob/master/Anexos/Conceptos/img/P_3/Reverse_1.PNG
+ [3]: https://github.com/erickbarcenas/C_Gato/blob/master/Anexos/Conceptos/img/P_3/Reverse_12.PNG
+
 
 ## Conclusión
 
