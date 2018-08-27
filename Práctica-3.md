@@ -19,26 +19,16 @@ El polimorfismo suele considerarse el tercer pilar de la programación orientada
 Programe una clase que incluya al menos un método que sea susceptible de tener un comportamiento distinto al ser heredado a una clase derivada. Declare este tipo de métodos como métodos virtuales. Elabore las pruebas de escritorio necesarias para verificar el funcionamiento correcto de toda la funcionalidad de la clase base.
 
 
-```internal abstract string Alarma();
-            internal virtual string Acelerar()
-        {
-            if (Distancia_Ingresada >= 50)
-            {
-                Activar_Aceleracion = "Acelerando"; //opción para moverse
-            }
-            else if (Distancia_Ingresada <= 2)
-            {
-                Activar_Aceleracion = "En proceso de desacelerar y detenerse"; //ya no se tiene que mover
-                Sonando_Alarma = Alarma();
-                Llantas_Stop = Frenar();
-            }
-            else
-            {
-                Activar_Aceleracion = " ";
-            }
-
-            return Activar_Aceleracion + " " + Sonando_Alarma + Llantas_Stop;
-        }```
+```csharp
+// Hello1.cs
+public class Hello1
+{
+    public static void Main()
+    {
+        System.Console.WriteLine("Hello, World!");
+    }
+}
+```
 
 
 ### [II. Actividad 2 - Implementación del polimorfismo](www.google.com)
