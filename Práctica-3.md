@@ -43,8 +43,7 @@ Programe una clase que incluya al menos un método que sea susceptible de tener 
 ```
 
 ***En las clases inferiores hice los cambios con override***
-<iframe width="560" height="315" src="https://www.youtube.com/embed/V1bFr2SWP1I" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>
-
+[![Everything Is AWESOME](http://i.imgur.com/Ot5DWAW.png)](https://youtu.be/StTqXEQ2l-Y?t=35s "Everything Is AWESOME")
 
 ### [II. Actividad 2 - Implementación del polimorfismo](www.google.com)
 
