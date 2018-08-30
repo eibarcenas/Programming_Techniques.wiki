@@ -1,10 +1,10 @@
 # Sobrecarga de métodos y operadores
 ## Objetivos de aprendizaje
 
-I. Objetivos generales: Entender el funcionamiento de las sobrecargas y su
+### I. Objetivos generales: Entender el funcionamiento de las sobrecargas y su
 aplicación en un programa.
 
-II. Objetivos específicos:
+### II. Objetivos específicos:
 Describir qué son las sobrecargas.
 Realizar la sobrecarga de métodos.
 Realizar la sobrecarga de operadores.
