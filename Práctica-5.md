@@ -106,7 +106,7 @@ namespace Practica_5
 }
 
  ```
-## Resultados
+## Resultado
 ![Imagen 1][1]  
  [1]: https://github.com/erickbarcenas/C_Gato/blob/master/Practica_5/img_5/Error_1.PNG
 
