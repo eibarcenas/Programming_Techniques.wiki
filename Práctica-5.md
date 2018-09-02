@@ -17,6 +17,95 @@ En cada método que pueda generar excepciones, incluya un bloque de código
 para el manejo de excepciones que, cuando menos, alerte al usuario sobre la
 ocurrencia de un error.
 
+´´´C_Sharp
+using System;
+using System.Collections.Generic;
+using System.ComponentModel;
+using System.Data;
+using System.Drawing;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+using System.Windows.Forms;
+
+namespace Practica_5
+{
+    
+    public partial class Form1 : Form
+    {
+        public Form1()
+        {
+            InitializeComponent();
+        }
+
+        Operacion_M calculo = new Operacion_M();
+        CountException contarl = new CountException();
+        Limpiar limpiarcito = new Limpiar();
+
+        private void AddProduct(object sender, EventArgs e)
+        {
+            try
+            {
+                Double Cuenta = 0, CapitalTotal = 0;
+                Double Precio = 0;
+                String Producto = null;
+                //if (this.txtboxProductName.Text != null && txtboxCost.Text != null && this.txt_AvailableCapital.Text != null)
+                // {
+                
+                     
+                    
+                    CapitalTotal = Convert.ToDouble(this.txt_AvailableCapital.Text);
+                    Precio = Convert.ToDouble(txtboxCost.Text);
+                    Producto = this.txtboxProductName.Text;
+
+                contarl.ContarLetras(Producto);
+
+
+                Listado.Items.Add(Producto + "\t$" + Precio);
+
+                    this.txtboxProductName.Focus();
+                    this.txtboxProductName.Clear();
+                    this.txtboxCost.Focus();
+                    this.txtboxCost.Clear();
+
+                    Cuenta = calculo.Suma_M(Precio);
+
+                    richCuenta.Text = "$" + Convert.ToString(Cuenta);
+                    Double ko = calculo.DienroRestante(CapitalTotal);
+                    txt_Remaining_Capital.Text = Convert.ToString(ko);
+               
+            }
+            catch (Exception)
+            {
+                MessageBox.Show("There is an error");
+                return;
+            }
+            
+        }
+
+        private void Only(object sender, KeyPressEventArgs e)
+        {
+            if (!(char.IsLetter(e.KeyChar)) && (e.KeyChar != (char)Keys.Back))
+            {
+                MessageBox.Show("Only Words", "Warning", MessageBoxButtons.OK, MessageBoxIcon.Exclamation);
+                e.Handled = true;
+                return;
+            }
+        }
+
+        private void LimpiarAcciones(object sender, EventArgs e)
+        {
+            limpiarcito.BorrarCampos(this);
+        }
+
+        private void adios(object sender, FormClosingEventArgs e)
+        {
+            MessageBox.Show("Bye");
+        }
+    }
+}
+
+´´´
 ### [II. Actividad 2 - Manejo individual de excepciones](www.google.com)
 
 Elabore una segunda versión mejorada del programa anterior, que pueda
