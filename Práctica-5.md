@@ -249,7 +249,7 @@ namespace Practica_5
  ```
 
 ## Resultados
-![Imagen 1][1]  ![Imagen 2][2]  ![Imagen 3][3]  ![Imagen 4][4]  ![Imagen 5][5]  ![Imagen 6][6]  ![Imagen 7][7] ![Imagen 8][8]    
+![Imagen 1][1]  ![Imagen 2][2]  ![Imagen 3][3]  ![Imagen 4][4]  ![Imagen 5][5]  ![Imagen 6][6]  ![Imagen 7][7] ![Imagen 8][8] ![Imagen 9][9]    
 
  [1]: https://github.com/erickbarcenas/C_Gato/blob/master/Practica_5/img_5/Exception_001.PNG
  [2]: https://github.com/erickbarcenas/C_Gato/blob/master/Practica_5/img_5/CheckDAta_0002.PNG
@@ -259,7 +259,7 @@ namespace Practica_5
  [6]:https://github.com/erickbarcenas/C_Gato/blob/master/Practica_5/img_5/item_5.PNG
  [7]:https://github.com/erickbarcenas/C_Gato/blob/master/Practica_5/img_5/item_5_6.PNG
 [8]:https://github.com/erickbarcenas/C_Gato/blob/master/Practica_5/img_5/finally_2.PNG
-
+[9]: https://github.com/erickbarcenas/C_Gato/blob/master/Practica_5/img_5/bye_09.PNG
 ## Conclusiones
 
 La escepciones utilizan tres bloques (try, catch, finally y dentro de este throw).
