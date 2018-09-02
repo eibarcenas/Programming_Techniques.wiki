@@ -17,7 +17,7 @@ En cada método que pueda generar excepciones, incluya un bloque de código
 para el manejo de excepciones que, cuando menos, alerte al usuario sobre la
 ocurrencia de un error.
 
-´´´C_Sharp
+ ```csharp
 using System;
 using System.Collections.Generic;
 using System.ComponentModel;
@@ -105,7 +105,7 @@ namespace Practica_5
     }
 }
 
-´´´
+ ```
 ### [II. Actividad 2 - Manejo individual de excepciones](www.google.com)
 
 Elabore una segunda versión mejorada del programa anterior, que pueda
