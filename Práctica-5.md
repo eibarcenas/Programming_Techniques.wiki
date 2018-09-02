@@ -9,7 +9,7 @@
 * Aprender a utilizar los bloques para el manejo de excepciones.
 
 ## Desarrollo
-### [I. Actividad 1 - Manejo general de excepciones](www.google.com)
+### [I. Actividad 1 - Manejo general de excepciones](https://github.com/erickbarcenas/C_Gato/blob/master/Practica_5/Practica_5/Form1.cs)
 
 Programe una clase que incluya al menos un método que sea susceptible de
 producir diferentes tipos de excepciones.
@@ -108,10 +108,10 @@ namespace Practica_5
  ```
 ## Resultados
 ![Imagen 1][1]  
- [1]: https://github.com/erickbarcenas/C_Gato/blob/master/Anexos/Conceptos/img/P_3/Driver_1.PNG
+ [1]: https://github.com/erickbarcenas/C_Gato/blob/master/Practica_5/img_5/Error_1.PNG
 
 
-### [II. Actividad 2 - Manejo individual de excepciones](www.google.com)
+### [II. Actividad 2 - Manejo individual de excepciones](https://github.com/erickbarcenas/C_Gato/blob/master/Practica_5/Practica_5/Form1.cs)
 
 Elabore una segunda versión mejorada del programa anterior, que pueda
 distinguir al menos dos tipos de excepciones, dentro de un mismo bloque de
@@ -249,11 +249,16 @@ namespace Practica_5
  ```
 
 ## Resultados
-![Imagen 1][1]  ![Imagen 2][2]  ![Imagen 3][3]  
+![Imagen 1][1]  ![Imagen 2][2]  ![Imagen 3][3]  ![Imagen 4][4]  ![Imagen 5][5]  ![Imagen 6][6]  ![Imagen 7][7] ![Imagen 8][8]    
 
- [1]: https://github.com/erickbarcenas/C_Gato/blob/master/Anexos/Conceptos/img/P_3/Driver_1.PNG
- [2]: https://github.com/erickbarcenas/C_Gato/blob/master/Anexos/Conceptos/img/P_3/Reverse_1.PNG
- [3]: https://github.com/erickbarcenas/C_Gato/blob/master/Anexos/Conceptos/img/P_3/Reverse_12.PNG
+ [1]: https://github.com/erickbarcenas/C_Gato/blob/master/Practica_5/img_5/Exception_001.PNG
+ [2]: https://github.com/erickbarcenas/C_Gato/blob/master/Practica_5/img_5/CheckDAta_0002.PNG
+ [3]: https://github.com/erickbarcenas/C_Gato/blob/master/Practica_5/img_5/words_1.PNG
+ [4]: https://github.com/erickbarcenas/C_Gato/blob/master/Practica_5/img_5/money_3.PNG
+ [5]: https://github.com/erickbarcenas/C_Gato/blob/master/Practica_5/img_5/exception_4.PNG
+ [6]:https://github.com/erickbarcenas/C_Gato/blob/master/Practica_5/img_5/item_5.PNG
+ [7]:https://github.com/erickbarcenas/C_Gato/blob/master/Practica_5/img_5/item_5_6.PNG
+[8]:https://github.com/erickbarcenas/C_Gato/blob/master/Practica_5/img_5/finally_2.PNG
 
 ## Conclusiones
 
