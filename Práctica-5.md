@@ -9,7 +9,7 @@
 * Aprender a utilizar los bloques para el manejo de excepciones.
 
 ## Desarrollo
-### [I. Actividad 1 - Manejo general de excepciones](https://github.com/erickbarcenas/C_Gato/blob/master/Practica_5/Practica_5/Form1.cs)
+### [I. Actividad 1 - Manejo general de excepciones (https://github.com/erickbarcenas/C_Gato/blob/master/Practica_5/Practica_5/Form1.cs)
 
 Programe una clase que incluya al menos un método que sea susceptible de
 producir diferentes tipos de excepciones.
@@ -106,9 +106,9 @@ namespace Practica_5
 }
 
  ```
+
 ## Resultado
-![Imagen 1][1]  
- [1]: https://github.com/erickbarcenas/C_Gato/blob/master/Practica_5/img_5/Error_1.PNG
+![Imagen 1](https://github.com/erickbarcenas/C_Gato/blob/master/Practica_5/img_5/Error_1.PNG)
 
 
 ### [II. Actividad 2 - Manejo individual de excepciones](https://github.com/erickbarcenas/C_Gato/blob/master/Practica_5/Practica_5/Form1.cs)
