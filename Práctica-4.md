@@ -109,6 +109,13 @@ namespace Robot
 }
 
 ```
+## Resultados
+
+![Imagen 1][1]  ![Imagen 2][2]  ![Imagen 3][3]    
+
+ [1]: https://github.com/erickbarcenas/C_Gato/blob/master/Practica_5/img_5/Exception_001.PNG
+ [2]: https://github.com/erickbarcenas/C_Gato/blob/master/Practica_5/img_5/CheckDAta_0002.PNG
+ [3]: https://github.com/erickbarcenas/C_Gato/blob/master/Practica_5/img_5/words_1.PNG
 
 ### [II. Actividad 2 - Implementar sobrecarga de operadores](www.google.com)
 
