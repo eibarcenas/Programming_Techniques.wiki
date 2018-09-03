@@ -130,7 +130,24 @@ Realizar un programa en donde se muestre, con 3 ejemplos, el uso de la
 sobrecarga de operadores realizada.
 ```csharp
 //Program.cs
+     RestaOperadoresSobrecargada v1 = new RestaOperadoresSobrecargada();
+            Console.WriteLine("Carga el primer número");
+            v1.Cargar();
+            RestaOperadoresSobrecargada v2 = new RestaOperadoresSobrecargada();
+            Console.WriteLine("Carga el segundo número");
+            v2.Cargar();
+            Console.WriteLine("Primer número");
+            v1.Imprimir();
+            Console.WriteLine("Segundo número");
+            v2.Imprimir();
+            RestaOperadoresSobrecargada vt;
+            vt = v1 - v2;
+            Console.WriteLine("Resta Resultante");
+            vt.Imprimir();
+            Console.ReadKey();
 
+
+```csharp
 //RestaOperadoresSobrecargar.cs
 using System;
 using System.Collections.Generic;
@@ -191,4 +208,4 @@ namespace Robot
  [7]: https://github.com/erickbarcenas/C_Gato/blob/master/Practica_4/img_4/Casos_Componentes_03.PNG
 ## Conclusiones
 
-
+La sobrecarga de métodos nos permite utilizar el mismo nombre del 'metodo' con lo cual podemos variar sus parámetros y por ende obtener un retorno diferente según los datos que nos ha proporcionado el usuario.
