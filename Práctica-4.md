@@ -19,6 +19,97 @@ sobrecargas para ese método.
 Elabore un programa en donde se verifique el uso de las diferentes sobrecargas
 del método.
 
+
+´´´csharp
+//Program.cs
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace Robot
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            int total_numeros, suma_1;
+            int[] array3;
+            array3 = new int[4];
+            Puntaje point = new Puntaje();
+
+            Console.WriteLine("Cuántos números quieres sumar [2],[3],[4]");
+            total_numeros = Convert.ToInt16(Console.ReadLine());
+
+            for (int i=1; i< total_numeros+1; i++)
+            {
+                Console.WriteLine("[{0}]:",i );
+                array3[i-1] = Convert.ToInt16(Console.ReadLine());
+            }
+
+            if(total_numeros == 2)
+            {
+            suma_1 = point.sumar_numeros(array3[0], array3[1]);
+            }
+            else if(total_numeros == 3)
+            {
+                suma_1 =point.sumar_numeros(array3[0], array3[1], array3[2]);
+            }
+            else 
+            {
+                suma_1 = point.sumar_numeros(array3[0], array3[1], array3[2],array3[3]);
+            }
+            Console.WriteLine("La suma es {0}", suma_1);
+            Console.ReadKey();
+
+
+           
+        }
+    }
+}
+
+´´´
+´´´csharp
+//Puntaje.cs
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace Robot
+{
+    class Puntaje
+    {
+        protected int a,b,c,d;
+        public int sumar_numeros(int a, int b)
+        {
+            this.a = a;
+            this.b = b;
+            return a+b ;
+        }
+
+        public int sumar_numeros(int a, int b, int c)
+        {
+            this.a = a;
+            this.b = b;
+            this.c = c;
+            return a + b + c;
+        }
+        public int sumar_numeros(int a, int b, int c, int d)
+        {
+            this.a = a;
+            this.b = b;
+            this.c = c;
+            this.d = d;
+            return a + b + c + d;
+        }
+    }
+}
+
+´´´
+
 ### [II. Actividad 2 - Implementar sobrecarga de operadores](www.google.com)
 
 Programe una clase que permita realizar operaciones entre los objetos
