@@ -20,7 +20,7 @@ Elabore un programa en donde se verifique el uso de las diferentes sobrecargas
 del método.
 
 
-´´´csharp
+```csharp
 //Program.cs
 using System;
 using System.Collections.Generic;
@@ -69,8 +69,8 @@ namespace Robot
     }
 }
 
-´´´
-´´´csharp
+```
+```csharp
 //Puntaje.cs
 using System;
 using System.Collections.Generic;
@@ -108,7 +108,7 @@ namespace Robot
     }
 }
 
-´´´
+```
 
 ### [II. Actividad 2 - Implementar sobrecarga de operadores](www.google.com)
 
@@ -119,7 +119,8 @@ instrucciones y así crear un nuevo objeto con el resultado de la operación. El
 funcionamiento debe parecer natural y acorde al operador utilizado.
 Realizar un programa en donde se muestre, con 3 ejemplos, el uso de la
 sobrecarga de operadores realizada.
-
+```csharp
+```
 ## Conclusiones
 
 
