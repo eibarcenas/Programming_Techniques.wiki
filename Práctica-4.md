@@ -11,7 +11,7 @@ Realizar la sobrecarga de operadores.
 
 ## Desarrollo
 
-### [I. Actividad 1 - Implementar sobrecarga de métodos](www.google.com)
+### [I. Actividad 1 - Implementar sobrecarga de métodos](https://github.com/erickbarcenas/C_Gato/blob/master/Practica_4/Robot/Program.cs)
 
 Programe una clase que incluya un método que sea susceptible de tener un
 comportamiento distinto al proporcionar diferentes parámetros. Definir 3
@@ -115,11 +115,14 @@ namespace Robot
 
 
  [1]: https://github.com/erickbarcenas/C_Gato/blob/master/Practica_4/img_4/o_01.PNG
+
  [2]: https://github.com/erickbarcenas/C_Gato/blob/master/Practica_4/img_4/o_02.PNG
+
  [3]: https://github.com/erickbarcenas/C_Gato/blob/master/Practica_4/img_4/o_03.PNG
+
  [4]: https://github.com/erickbarcenas/C_Gato/blob/master/Practica_4/img_4/o_04.PNG
 
-### [II. Actividad 2 - Implementar sobrecarga de operadores](www.google.com)
+### [II. Actividad 2 - Implementar sobrecarga de operadores](https://github.com/erickbarcenas/C_Gato/blob/master/Practica_4/Robot/Program.cs)
 
 Programe una clase que permita realizar operaciones entre los objetos
 generados de ésta. Definir al menos dos métodos que utilicen los operadores
