@@ -111,11 +111,13 @@ namespace Robot
 ```
 ## Resultados
 
-![Imagen 1][1]  ![Imagen 2][2]  ![Imagen 3][3]    
+![Imagen 1][1]  ![Imagen 2][2]  ![Imagen 3][3]  ![Imagen 4][4]    
 
- [1]: https://github.com/erickbarcenas/C_Gato/blob/master/Practica_5/img_5/Exception_001.PNG
- [2]: https://github.com/erickbarcenas/C_Gato/blob/master/Practica_5/img_5/CheckDAta_0002.PNG
- [3]: https://github.com/erickbarcenas/C_Gato/blob/master/Practica_5/img_5/words_1.PNG
+
+ [1]: https://github.com/erickbarcenas/C_Gato/blob/master/Practica_4/img_4/o_01.PNG
+ [2]: https://github.com/erickbarcenas/C_Gato/blob/master/Practica_4/img_4/o_02.PNG
+ [3]: https://github.com/erickbarcenas/C_Gato/blob/master/Practica_4/img_4/o_03.PNG
+ [4]: https://github.com/erickbarcenas/C_Gato/blob/master/Practica_4/img_4/o_04.PNG
 
 ### [II. Actividad 2 - Implementar sobrecarga de operadores](www.google.com)
 
@@ -127,7 +129,66 @@ funcionamiento debe parecer natural y acorde al operador utilizado.
 Realizar un programa en donde se muestre, con 3 ejemplos, el uso de la
 sobrecarga de operadores realizada.
 ```csharp
+//Program.cs
+
+//RestaOperadoresSobrecargar.cs
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace Robot
+{
+    class RestaOperadoresSobrecargada
+    {
+        private int[] resta_b;
+
+        public RestaOperadoresSobrecargada()
+        {
+            resta_b = new int[2];
+        }
+
+        public void Cargar()
+        {
+            for (int f = 0; f < resta_b.Length; f++)
+            {
+                Console.Write("Ingrese componente:");
+                resta_b[f] = int.Parse(Console.ReadLine());
+            }
+        }
+
+        public void Imprimir()
+        {
+            for (int f = 0; f < resta_b.Length; f++)
+            {
+                Console.Write(resta_b[f] + " ");
+            }
+            Console.WriteLine();
+        }
+
+        public static RestaOperadoresSobrecargada operator -(RestaOperadoresSobrecargada v1, RestaOperadoresSobrecargada v2)
+        {
+            RestaOperadoresSobrecargada res = new RestaOperadoresSobrecargada();
+            for (int f = 0; f < res.resta_b.Length; f++)
+            {
+                res.resta_b[f] = v1.resta_b[f] - v2.resta_b[f];
+            }
+            return res;
+        }
+    }
+}
+
+
+
 ```
+## Resultados
+![Imagen 5][5]  ![Imagen 6][6]  ![Imagen 7][7]     
+
+
+ [5]: https://github.com/erickbarcenas/C_Gato/blob/master/Practica_4/img_4/Casos_Componentes.PNG
+ [6]: https://github.com/erickbarcenas/C_Gato/blob/master/Practica_4/img_4/Casos_Componentes_02.PNG
+ [7]: https://github.com/erickbarcenas/C_Gato/blob/master/Practica_4/img_4/Casos_Componentes_03.PNG
 ## Conclusiones
 
 
