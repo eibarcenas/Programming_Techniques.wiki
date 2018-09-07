@@ -1,7 +1,9 @@
 # Arreglos Unidimensionales
 ## 2. Objetivos de aprendizaje
-### I. Objetivos generales: Entender el uso, creación y manejo de los datos conocidos
+### I. Objetivos generales: 
+Entender el uso, creación y manejo de los datos conocidos
 como arreglos unidimensionales.
+
 ### II. Objetivos específicos:
 Entender el funcionamiento de un arreglo.
 Aprender a crear un arreglo.
