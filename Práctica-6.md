@@ -220,7 +220,7 @@ namespace Practica_6
 
 }
 ```
-## Resultados
+## [Resultados en bloc de notas](https://github.com/erickbarcenas/C_Gato/blob/master/Practica_6/Pruebas_Objetivo_1.txt)
 
 ![Imagen 1][1]  ![Imagen 2][2]  ![Imagen 3][3]  ![Imagen 4][4]   ![Imagen 5][5]  ![Imagen 6][6]  ![Imagen 7][7]  
 ![Imagen 8][8]      
@@ -314,7 +314,7 @@ namespace Practica_6
     }
 }
 ```
-## Resultados
+## [Resultados en bloc de notas](https://github.com/erickbarcenas/C_Gato/blob/master/Practica_6/Pruebas_Objetivo_2.txt)
 ![Imagen 1][1]  ![Imagen 2][2]  ![Imagen 3][3]  
 
 
