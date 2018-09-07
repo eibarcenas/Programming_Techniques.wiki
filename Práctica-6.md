@@ -4,7 +4,21 @@
 Entender el uso, creación y manejo de los datos conocidos
 como arreglos unidimensionales.
 
-  ```csharp
+### II. Objetivos específicos:
+Entender el funcionamiento de un arreglo.
+Aprender a crear un arreglo.
+Aprender los métodos para trabajar con arreglos unidimensionales.
+
+## Desarrollo
+
+### [I. Actividad 1 - Implementación de un arreglo](https://github.com/erickbarcenas/C_Gato/blob/master/Practica_6/Practica_6/Program.cs)
+
+El alumno utilizará una estructura de datos del tipo arreglo para generar un
+registro de datos de algún tipo de objeto utilizando al menos 3 operaciones
+fundamentales para el manejo de arreglos, incluyendo el manejo de al menos 2
+excepciones.
+
+```csharp
 //program.cs
     class Program
     {
@@ -73,10 +87,9 @@ como arreglos unidimensionales.
                         Console.ReadKey();
                         break;
 
-    ```
+```
 
-
-  ```csharp
+```csharp
 
 //OperacionesArreglos.cs
 
@@ -206,7 +219,7 @@ namespace Practica_6
     }
 
 }
-    ```
+```
 ## Resultados
 
 ![Imagen 1][1]  ![Imagen 2][2]  ![Imagen 3][3]  ![Imagen 4][4]   ![Imagen 5][5]  ![Imagen 6][6]  ![Imagen 7][7]  
@@ -226,19 +239,6 @@ namespace Practica_6
  [7]: https://github.com/erickbarcenas/C_Gato/blob/15e219359aa3f1ae8e6e5cb005e8bf838b1322b3/Practica_6/P_6/img_6/ArgumentException_Solucion.PNG
  [8]: https://github.com/erickbarcenas/C_Gato/blob/15e219359aa3f1ae8e6e5cb005e8bf838b1322b3/Practica_6/P_6/img_6/ArgumentException_Solucion.PNG
 
-### II. Objetivos específicos:
-Entender el funcionamiento de un arreglo.
-Aprender a crear un arreglo.
-Aprender los métodos para trabajar con arreglos unidimensionales.
-
-## Desarrollo
-
-### [I. Actividad 1 - Implementación de un arreglo](https://github.com/erickbarcenas/C_Gato/blob/master/Practica_6/Practica_6/Program.cs)
-
-El alumno utilizará una estructura de datos del tipo arreglo para generar un
-registro de datos de algún tipo de objeto utilizando al menos 3 operaciones
-fundamentales para el manejo de arreglos, incluyendo el manejo de al menos 2
-excepciones.
 
 ### [II. Actividad 2 - Operaciones con los datos de arreglos](www.google.com)
 
@@ -246,10 +246,7 @@ El alumno realizará operaciones con los valores almacenados en al menos dos
 arreglos, utilizando para ello las estructuras de control más adecuadas.
 
 
-
-## Resultados
-
-  ```csharp
+```csharp
 
 //program.cs
  case 77:
@@ -272,9 +269,9 @@ arreglos, utilizando para ello las estructuras de control más adecuadas.
                         multi_1.RestaVector();
                         Console.ReadKey();
                         break;
-    ```
+```
 
-  ```csharp
+```csharp
 
 //OperacionesAlgebraicas.cs
 using System;
@@ -316,7 +313,8 @@ namespace Practica_6
         }
     }
 }
-    ```
+```
+## Resultados
 ![Imagen 1][1]  ![Imagen 2][2]  ![Imagen 3][3]  
 
 
