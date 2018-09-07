@@ -325,3 +325,6 @@ namespace Practica_6
  [3]: https://github.com/erickbarcenas/C_Gato/blob/15e219359aa3f1ae8e6e5cb005e8bf838b1322b3/Practica_6/P_6/img_6/Multiplicacion.PNG
 
  [4]: https://github.com/erickbarcenas/C_Gato/blob/15e219359aa3f1ae8e6e5cb005e8bf838b1322b3/Practica_6/P_6/img_6/Insercion_4_INICIO.PNG
+
+## Conclusiones
+Los arreglos unidimensionales, también conocidos como vectores son de gran utilidad para almacenar datos que están relacionados, gracias a esta estructura se pueden realizar operaciones con datos comunes. Así mismo, son de gran utilidad para guardar 'n' valores con la misma variable.
