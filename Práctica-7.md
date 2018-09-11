@@ -19,6 +19,19 @@ Para el almacenamiento, consulta y modificación de los valores almacenados en
 cada arreglo, así como para la visualización de los resultados generados, se
 deberá implementar una interfaz gráfica de usuario que sea adecuada y fácil de
 utilizar.
+## Resultados
+![Imagen 1][1]  ![Imagen 2][2]  ![Imagen 3][3]  ![Imagen 4][4]  ![Imagen 5][5]  ![Imagen 6][6]  ![Imagen 7][7] ![Imagen 8][8] ![Imagen 9][9]  ![Imagen 10][10]     
+
+ [1]: https://github.com/erickbarcenas/C_Gato/blob/master/Practica_5/img_5/Exception_001.PNG
+ [2]: https://github.com/erickbarcenas/C_Gato/blob/master/Practica_5/img_5/CheckDAta_0002.PNG
+ [3]: https://github.com/erickbarcenas/C_Gato/blob/master/Practica_5/img_5/words_1.PNG
+ [4]: https://github.com/erickbarcenas/C_Gato/blob/master/Practica_5/img_5/money_3.PNG
+ [5]: https://github.com/erickbarcenas/C_Gato/blob/master/Practica_5/img_5/exception_4.PNG
+ [6]:https://github.com/erickbarcenas/C_Gato/blob/master/Practica_5/img_5/item_5.PNG
+ [7]:https://github.com/erickbarcenas/C_Gato/blob/master/Practica_5/img_5/item_5_6.PNG
+[8]:https://github.com/erickbarcenas/C_Gato/blob/master/Practica_5/img_5/finally_2.PNG
+[9]: https://github.com/erickbarcenas/C_Gato/blob/master/Practica_5/img_5/bye_09.PNG
+[10]: https://github.com/erickbarcenas/C_Gato/blob/master/Practica_5/img_5/bye_09.PNG
 
 ### [Actividad 2 - Arreglos multidimensionales de objetos](www.google.com)
 
