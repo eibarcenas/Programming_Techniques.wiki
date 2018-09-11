@@ -9,7 +9,7 @@ Implementar una matriz de algún de tipo de objeto.
 
 ## Desarrollo
 
-### [I. Actividad 1 - Arreglos multidimensionales de datos básicos](www.google.com)
+### [I. Actividad 1 - Arreglos multidimensionales de datos básicos](https://github.com/erickbarcenas/C_Gato/tree/master/Practica_7)
 
 El alumno definirá al menos dos arreglos de dos o más dimensiones para
 almacenar diversos valores de datos básicos (enteros, flotantes, cadenas,
