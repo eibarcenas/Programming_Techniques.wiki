@@ -28,7 +28,7 @@ utilizar.
  [4]: https://github.com/erickbarcenas/C_Gato/blob/master/Practica_7/Objetivo%201/img_7/A_limpia_4.PNG
  [5]: https://github.com/erickbarcenas/C_Gato/blob/master/Practica_7/Objetivo%201/img_7/B_cambioValores.PNG
  [6]:https://github.com/erickbarcenas/C_Gato/blob/master/Practica_7/Objetivo%201/img_7/C_Resta.PNG
- [7]:https://github.com/erickbarcenas/C_Gato/blob/master/Practica_5/img_5/item_5_6.PNG
+ [7]:https://github.com/erickbarcenas/C_Gato/blob/master/Practica_7/Objetivo%201/img_7/C_multi.PNG
 [8]:https://github.com/erickbarcenas/C_Gato/blob/master/Practica_7/Objetivo%201/img_7/C_Suma.PNG
 [9]: https://github.com/erickbarcenas/C_Gato/blob/master/Practica_7/Objetivo%201/img_7/D_EditarCambios.PNG
 [10]: https://github.com/erickbarcenas/C_Gato/blob/master/Practica_7/Objetivo%201/img_7/D_EditarCambios_Suma.PNG
