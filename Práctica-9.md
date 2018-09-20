@@ -1,10 +1,13 @@
 # Implementación de interfaces
 
 ## Objetivos de aprendizaje
-### I. Objetivo general: Desarrollar programas que requieran la reutilización de
+### I. Objetivo general: 
+Desarrollar programas que requieran la reutilización de
 código a partir de dos o más clases que comparten algunas características en
 común.
+
 ### II. Objetivos específicos:
+
 * Desarrollar interfaces.
 * Implementar las interfaces.
 * Visualizar la ventaja de reutilizar código a partir de una interfaz.
