@@ -20,6 +20,69 @@ superclase todos los métodos que las subclases contengan en común.
 Posteriormente, deberán definirse al menos dos métodos que no puedan ser
 compartidos por al menos una de las subclases. Deberá entonces definirse también
 al menos una interfaz que incluya esos métodos.
+
+```csharp
+namespace Chats
+{
+    class SubClaseMessengerFacebook: ClaseMensajes
+    {
+        public SubClaseMessengerFacebook(string publicacion):base(publicacion)
+        {
+            this.publicacion = publicacion;
+        }
+    }
+}
+```
+
+```csharp
+namespace Chats
+{
+    internal class SubClaseWhatsApp : ClaseMensajes
+    {
+        public  SubClaseWhatsApp(string publicacion) : base(publicacion)
+        {
+            this.publicacion = publicacion;
+        }
+    }     
+}
+```
+
+```csharp
+namespace Chats
+{
+  class SubClaseInstagram :ClaseMensajes, InterfaceHastag
+    {
+        public SubClaseInstagram(string publicacion) : base(publicacion)
+        {
+            this.publicacion = publicacion;
+        }
+
+        public string IngresaHastag(string hastag)
+        {
+            return ": " + hastag;
+        }
+    }
+}
+```
+
+```csharp
+namespace Chats
+{
+    interface InterfaceHastag
+    {
+        string IngresaHastag(string hastag);
+    }
+}
+```
+
+```csharp
+
+```
+
+```csharp
+
+```
+
 ## [Resultados - bloc de notas](www.google.com)
 
 ### [II. Actividad 2 - Implementación de Interfaces](www.google.com)
