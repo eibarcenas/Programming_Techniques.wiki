@@ -101,15 +101,10 @@ namespace Chats
 
 ```
 
-
-
-## [Resultados](www.google.com)
-
 ### [II. Actividad 2 - Implementación de Interfaces](www.google.com)
 
 El alumno desarrollará un programa en donde se implementarán la o las
 interfaces para cada una de las subclases donde son necesarias.
-## [Resultados - bloc de notas](www.google.com)
 
 ```csharp
 using System;
@@ -176,6 +171,7 @@ namespace Chats
 }
 ```
 ## [Resultados - bloc de notas](www.google.com)
-
+![Imagen 1][1]   
+ [1]: https://github.com/erickbarcenas/C_Gato/blob/15e219359aa3f1ae8e6e5cb005e8bf838b1322b3/Practica_6/P_6/img_6/Objetivo_2_Suma.PNG
 
 ## Conclusiones
