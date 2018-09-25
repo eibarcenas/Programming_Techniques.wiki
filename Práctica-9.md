@@ -24,11 +24,26 @@ al menos una interfaz que incluya esos métodos.
 ```csharp
 namespace Chats
 {
-    class SubClaseMessengerFacebook: ClaseMensajes
+    class SubClaseMessengerFacebook: ClaseMensajes, InterfaceProgramarPublicacion
     {
         public SubClaseMessengerFacebook(string publicacion):base(publicacion)
         {
             this.publicacion = publicacion;
+        }
+
+
+        public string GuardarMipublicacionPreprogramada(bool sino)
+        {
+           string estado = "";
+            if (sino==true)
+            {
+                estado = " guardando tu acción";
+            }
+            else
+            {
+                estado = "borrando tu acción";
+            }
+            return estado;
         }
     }
 }
@@ -76,19 +91,91 @@ namespace Chats
 ```
 
 ```csharp
+namespace Chats
+{
+    interface InterfaceProgramarPublicacion
+    {
+        string GuardarMipublicacionPreprogramada(Boolean sino);
+    }
+}
 
 ```
 
-```csharp
 
-```
 
-## [Resultados - bloc de notas](www.google.com)
+## [Resultados](www.google.com)
 
 ### [II. Actividad 2 - Implementación de Interfaces](www.google.com)
 
 El alumno desarrollará un programa en donde se implementarán la o las
 interfaces para cada una de las subclases donde son necesarias.
 ## [Resultados - bloc de notas](www.google.com)
+
+```csharp
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace Chats
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            string ubicacion;
+            string emoji;
+            string etiqueta;
+            string hastag;
+            string sinoPublicar;
+            string respuesta;
+
+            Console.WriteLine("Bienvenido a las redes sociales más influyentes\npublica de forma aleatoria\n");
+
+            //Las instanciaciones de las -subclases-
+            SubClaseInstagram instagram = new SubClaseInstagram("Tus acciones en ");
+            etiqueta = instagram.Etiquetar();
+
+            SubClaseMessengerFacebook fb = new SubClaseMessengerFacebook("Tus acciones en ");
+            ubicacion = fb.Ubicacion();
+
+            SubClaseWhatsApp wa = new SubClaseWhatsApp("Tus acciones en ");
+            emoji = wa.Emoji();
+
+
+            //Accediendo a la interface 
+            hastag = instagram.IngresaHastag("#TecnicasProgram");
+
+           
+
+            Console.WriteLine(fb.Estado() + "Facebook" );
+            Console.WriteLine("Estas agregando tu ubicacion: " + ubicacion);
+            Console.WriteLine("¿Deseas guardar la acción?");
+            respuesta = Console.ReadLine();
+            if(respuesta == "si")
+            {
+                //Accediendo a la interface 
+                sinoPublicar = fb.GuardarMipublicacionPreprogramada(true);
+            }
+            else
+            {
+                //Accediendo a la interface 
+                sinoPublicar = fb.GuardarMipublicacionPreprogramada(false);
+            }
+            Console.WriteLine(fb.Estado() + "facebook han conclcuido" + sinoPublicar);
+
+            Console.WriteLine(wa.Estado() + "WhatsApp");
+            Console.WriteLine("Estas agregando un emoji: " + emoji);
+            Console.WriteLine(instagram.Estado() + "Instagram");
+            Console.WriteLine("Estas agregando una etiqueta " + etiqueta + " y un hastag aleatorio" + hastag);
+            Console.ReadKey();
+
+        }
+    }
+}
+```
+## [Resultados - bloc de notas](www.google.com)
+
 
 ## Conclusiones
