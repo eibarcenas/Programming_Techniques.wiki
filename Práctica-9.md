@@ -170,8 +170,8 @@ namespace Chats
     }
 }
 ```
-## [Resultados - bloc de notas](www.google.com)
+## [Resultados - bloc de notas](https://github.com/erickbarcenas/C_Gato/blob/master/Practica_9/Pruebas.txt)
 ![Imagen 1][1]   
- [1]: https://github.com/erickbarcenas/C_Gato/blob/15e219359aa3f1ae8e6e5cb005e8bf838b1322b3/Practica_6/P_6/img_6/Objetivo_2_Suma.PNG
-
+ [1]:https://github.com/erickbarcenas/C_Gato/blob/master/Practica_9/img_p9/ev_2.PNG
 ## Conclusiones
+Las interfaces nos permiten declarar todos los métodos a implementar en determindas clases permitiendo así cumplir con todas las acciones establecidas
