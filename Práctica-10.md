@@ -7,7 +7,7 @@ Definir la creación e invocación de eventos en una clase.
 Definir métodos en una clase para manejar eventos generados por otras
 clases.
 
-[I. Actividad 1 - Crear y manejar un evento](www.googole.com)
+## [I. Actividad 1 - Crear y manejar un evento](www.googole.com)
 
 Realice una clase editor que contenga un evento que se produzca cuando, en un
 atributo, se modifique alguna característica seleccionada (como su valor,
@@ -25,7 +25,7 @@ evento. Verifique el funcionamiento del evento en su programa.
 #Resultados
 
 
-[II. Actividad 2 - Manejar eventos en interfaces gráficas de usuario](www.googole.com)
+## [II. Actividad 2 - Manejar eventos en interfaces gráficas de usuario](www.googole.com)
 Cree una interfaz gráfica de usuario que contenga 3 diferentes controles (botón,
 etiqueta, lista desplegable, etc.). Suscríbase a dos eventos de cada control
 seleccionado, es decir, manejará 6 eventos en total.
