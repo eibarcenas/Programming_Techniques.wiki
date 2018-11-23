@@ -7,7 +7,7 @@ Entregar en GitHub
 * Pruebas
 
 
-# Practica 11
+## Practica 11
 
 ### **Objetivo del cliente:** 
 Desarrollar una herramienta que permita sumar y restar dos números. Desplegar el resultado en un campo de texto una vez que se presiona un boton.
