@@ -7,6 +7,5 @@ De la práctica 3 entregar los siguientes diagramas utilizando UML. Diagrama de 
 ![Diagrama_C_Uso](https://github.com/erickbarcenas/Programming_Techniques/blob/master/Practica%203.1/Casos_Uso.JPG)
 
 ## Diagrama de interacciones
-[Diagrama_interacciones!](#)
+![Diagrama_interacciones](https://github.com/erickbarcenas/Programming_Techniques/blob/master/Practica%203.1/interacciones%20del%20sistema.JPG)
 
-## Diagrama de máquina de estados
