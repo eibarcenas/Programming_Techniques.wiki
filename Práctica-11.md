@@ -1,3 +1,6 @@
+![APP](https://github.com/erickbarcenas/Programming_Techniques/blob/master/Pr%C3%A1ctica_11/App.JPG)
+
+
 Completar el programa que cumpla con los requisitos escritos en clase.
 Entregar en GitHub 
 * Requisitos
